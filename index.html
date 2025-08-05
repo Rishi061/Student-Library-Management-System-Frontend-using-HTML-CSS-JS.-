@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-book-open-reader"></i>
+                <h1>Digital Library</h1>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for books by title or author...">
+            </div>
+            <div class="user-profile">
+                <span>Welcome, Student!</span>
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </header>
+
+        <main>
+            <div class="dashboard">
+                <div class="stat-card">
+                    <i class="fas fa-book"></i>
+                    <div>
+                        <h3>Total Books</h3>
+                        <p id="total-books">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-hand-holding-hand"></i>
+                    <div>
+                        <h3>Books Issued</h3>
+                        <p>3</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Overdue</h3>
+                        <p>1</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="book-list-section">
+                <h2>Available Books</h2>
+                <div id="book-list" class="book-grid">
+                    </div>
+            </section>
+        </main>
+
+       <footer>
+    <p>&copy; 2023 Student Library Management System | Made with <i class="fas fa-heart" style="color: #e25555;"></i> by Rishi</p>
+</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
